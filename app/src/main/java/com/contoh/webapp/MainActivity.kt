@@ -17,7 +17,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var swipeRefresh: SwipeRefreshLayout
     
     // GANTI URL DI BAWAH INI DENGAN SITUS ANDA
-    private val targetUrl = "https://www.ppid.pacitankab.go.id"
+    private val targetUrl = "https://ppid.pacitankab.go.id/"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
